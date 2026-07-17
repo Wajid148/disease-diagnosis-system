@@ -1,0 +1,30 @@
+{
+  "note": "Sample/demo hospital directory. Replace with a live Google Places / Maps API or verified hospital database before real-world use.",
+  "cities": {
+    "Islamabad": [
+      {"name": "Pakistan Institute of Medical Sciences (PIMS)", "type": "Multi-specialty / Public", "specialties": ["General Physician", "Cardiologist", "Neurologist", "Pulmonologist", "Endocrinologist", "Infectious Disease Specialist", "Gastroenterologist / Hepatologist", "Orthopedic Surgeon", "Urologist"], "phone": "051-9261170"},
+      {"name": "Shifa International Hospital", "type": "Multi-specialty / Private", "specialties": ["Cardiologist", "Dermatologist", "Rheumatologist", "Allergist / Immunologist", "Gastroenterologist", "Vascular Surgeon", "Proctologist / General Surgeon"], "phone": "051-8464646"},
+      {"name": "Maroof International Hospital", "type": "Multi-specialty / Private", "specialties": ["General Physician", "Cardiologist", "Orthopedic Surgeon", "Neurologist", "Urologist"], "phone": "051-2831727"}
+    ],
+    "Rawalpindi": [
+      {"name": "Benazir Bhutto Hospital", "type": "Multi-specialty / Public", "specialties": ["General Physician", "Infectious Disease Specialist", "Gastroenterologist", "Pulmonologist", "Orthopedic Surgeon"], "phone": "051-9290319"},
+      {"name": "Holy Family Hospital", "type": "Multi-specialty / Public", "specialties": ["General Physician", "Cardiologist", "Neurologist", "Endocrinologist", "Urologist"], "phone": "051-5556085"}
+    ],
+    "Lahore": [
+      {"name": "Services Hospital", "type": "Multi-specialty / Public", "specialties": ["General Physician", "Cardiologist", "Dermatologist", "Gastroenterologist", "Pulmonologist", "Orthopedic Surgeon"], "phone": "042-99231400"},
+      {"name": "Shaukat Khanum Memorial Hospital", "type": "Specialty / Private", "specialties": ["Infectious Disease Specialist", "General Physician"], "phone": "042-35905000"},
+      {"name": "Doctors Hospital", "type": "Multi-specialty / Private", "specialties": ["Cardiologist", "Neurologist", "Rheumatologist", "Endocrinologist", "Vascular Surgeon", "Urologist"], "phone": "042-35172701"}
+    ],
+    "Karachi": [
+      {"name": "Aga Khan University Hospital", "type": "Multi-specialty / Private", "specialties": ["Cardiologist", "Neurologist", "Gastroenterologist / Hepatologist", "Endocrinologist", "Dermatologist", "Rheumatologist", "Allergist / Immunologist", "Pulmonologist / Infectious Disease Specialist", "Urologist", "Vascular Surgeon", "Proctologist / General Surgeon"], "phone": "021-111911911"},
+      {"name": "Jinnah Postgraduate Medical Centre (JPMC)", "type": "Multi-specialty / Public", "specialties": ["General Physician", "Cardiologist", "Infectious Disease Specialist", "Orthopedic Surgeon", "Gastroenterologist"], "phone": "021-99201300"},
+      {"name": "Liaquat National Hospital", "type": "Multi-specialty / Private", "specialties": ["General Physician", "Cardiologist", "Neurologist", "Dermatologist", "Endocrinologist", "Urologist"], "phone": "021-34412611"}
+    ],
+    "Peshawar": [
+      {"name": "Lady Reading Hospital", "type": "Multi-specialty / Public", "specialties": ["General Physician", "Cardiologist", "Neurologist", "Infectious Disease Specialist", "Orthopedic Surgeon", "Pulmonologist"], "phone": "091-9211430"}
+    ],
+    "Quetta": [
+      {"name": "Bolan Medical Complex Hospital", "type": "Multi-specialty / Public", "specialties": ["General Physician", "Infectious Disease Specialist", "Gastroenterologist", "Orthopedic Surgeon"], "phone": "081-9201300"}
+    ]
+  }
+}
